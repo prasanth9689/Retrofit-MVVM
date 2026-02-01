@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#E91E63</color>
+    <color name="primaryDark">#C70345</color>
+    <color name="primaryLight">#E91E63</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="shadow_1">#d4d4d4</color>
+    <color name="completed_background">#E8F5E9</color>
+
+
+    <!--    For Normal/Light Mode-->
+    <color name="backgroundColor">#FFFFFF</color>
+
+    <color name="menuBackgroundColor">#C70345</color>
+    <color name="menuTextColor">#FFFFFF</color>
+    <color name="menuIconColor">#FFFFFF</color>
+
+    <color name="headlineTextColor">#141414</color>
+    <color name="secondlineTextColor">#4E4D4D</color>
+
+    <color name="buttonTextColor">#FFFFFF</color>
+
+    <color name="lineGreyColor">#8E8D8D</color>
+
+    <color name="textColor">#141414</color>
+    <color name="iconColor">#777777</color>
+    <color name="buttonColorWarning">#BA0000</color>
+    <color name="textLightColor">#777777</color>
+    <color name="cardBackgroundColor">#FFFFFF</color>
+    <color name="vectorColor">#B3B8BC</color>
+    <color name="textCardColor">#FFFFFF</color>
+    <color name="textHintColor">#777777</color>
+    <color name="errorBackgroundColor">#08273E</color>
+    <color name="textColorError">#FFFFFF</color>
+    <color name="textColorCustomButton">#FFFFFF</color>
+    <color name="backgroundCustomButton">#08273E</color>
+    <color name="bottomNavigationIconColor">#08273E</color>
+</resources>
